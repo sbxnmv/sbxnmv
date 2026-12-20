@@ -58,7 +58,7 @@ PCB design in EasyEDA, power electronics (boost converters), analog circuits (AM
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase" />
+  <img src="https://img.shields.io/badge/Firebase-F57C00?style=for-the-badge" alt="Firebase" />
   <img src="https://img.shields.io/badge/EasyEDA-1F6FEB?style=for-the-badge" alt="EasyEDA" />
   <img src="https://img.shields.io/badge/Falstad-555555?style=for-the-badge" alt="Falstad" />
 </p>
