@@ -5,7 +5,7 @@
 <br/>
 
 <a href="https://www.linkedin.com/in/s%C3%BCbhan-m%C9%99mm%C9%99dov/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
-<a href="YOUR_PORTFOLIO_URL"><img src="https://img.shields.io/badge/PORTFOLIO-FF7800?style=for-the-badge" alt="Portfolio" /></a>
+<a href="https://github.com/sbxnmv/My_Portfolio"><img src="https://img.shields.io/badge/PORTFOLIO-FF7800?style=for-the-badge" alt="Portfolio" /></a>
 
 <br/>
 
