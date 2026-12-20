@@ -25,15 +25,11 @@ My name is Subhan and I am an electronics engineering course mentor at TexnoLab,
 - 🛠️ I like finding out why a circuit stopped working and fixing it.
 - 🌐 See my work in my [Portfolio](https://github.com/sbxnmv/My_Portfolio).
 
-<h3 align="center">📬 Contact me</h3>
+### 📬 Contact
 
-<p align="center">Have a question about electronics, my projects, or mentoring? Feel free to reach out.</p>
+Have a question about electronics, my projects, or mentoring? Feel free to reach out.
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/s%C3%BCbhan-m%C9%99mm%C9%99dov/"><img src="https://img.shields.io/badge/LinkedIn-Subhan%20Memmedov-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
-  <a href="https://www.instagram.com/sbxn_mv/"><img src="https://img.shields.io/badge/Instagram-sbxn__mv-E4405F?style=for-the-badge" alt="Instagram" /></a>
-  <a href="https://wa.me/994509859998"><img src="https://img.shields.io/badge/WhatsApp-Message%20me-25D366?style=for-the-badge" alt="WhatsApp" /></a>
-</p>
+[LinkedIn](https://www.linkedin.com/in/s%C3%BCbhan-m%C9%99mm%C9%99dov/) · [Instagram](https://www.instagram.com/sbxn_mv/) · [WhatsApp](https://wa.me/994509859998)
 
 ### 🌱 I'm currently learning
 
