@@ -31,6 +31,10 @@ Have a question about electronics, my projects, or mentoring? Feel free to reach
 
 [LinkedIn](https://www.linkedin.com/in/s%C3%BCbhan-m%C9%99mm%C9%99dov/) · [Instagram](https://www.instagram.com/sbxn_mv/) · [WhatsApp](https://wa.me/994509859998)
 
+🤝 **Open to job opportunities, collaboration, and projects.** If you are working on something and think I could help, I would be glad to join.
+
+📂 Feel free to use and learn from the code in my repositories.
+
 ### 🌱 I'm currently learning
 
 PCB design in EasyEDA, power electronics (boost converters), analog circuits (AM radio), and German.
