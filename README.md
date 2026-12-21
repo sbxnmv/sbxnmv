@@ -23,7 +23,7 @@ My name is Subhan and I am an electronics engineering course mentor at TexnoLab,
 - 🐍 I build small Python tools with tkinter and Firebase.
 - 🤝 I mentor students at TexnoLab.
 - 🛠️ I like finding out why a circuit stopped working and fixing it.
-- 🌐 See my work in my [Portfolio]([https://github.com/sbxnmv/My_Portfolio](https://sbxnmv.github.io/My_Portfolio/).
+- 🌐 See my work in my [Portfolio](https://sbxnmv.github.io/My_Portfolio/).
 
 ### 📬 Contact
 
